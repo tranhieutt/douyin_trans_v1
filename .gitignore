@@ -1,0 +1,9 @@
+/.venv/
+__pycache__/
+*.py[cod]
+/douyin-vi-editor/input/
+/douyin-vi-editor/output/
+/douyin-vi-editor/cau_hinh.json
+cookies*.txt
+.env
+.env.*

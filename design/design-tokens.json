@@ -1,0 +1,668 @@
+{
+  "colors": {
+    "bg": "#faf8f2",
+    "bgSecondary": "#faf2e5",
+    "text": "#2d3d52",
+    "textSecondary": "#5c6b7e",
+    "primary": "#e6bf7e",
+    "secondary": "#b58748",
+    "border": "#fffefa",
+    "palette": [
+      {
+        "hex": "#ffffff",
+        "role": "block",
+        "count": 1,
+        "area": 1336753,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#faf2e5",
+        "role": "block",
+        "count": 1,
+        "area": 87179,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#2d3d52",
+        "role": "text-accent",
+        "count": 1,
+        "area": 55510,
+        "contrast": "light"
+      },
+      {
+        "hex": "#e8b7b1",
+        "role": "block",
+        "count": 1,
+        "area": 35730,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#e1eee7",
+        "role": "button",
+        "count": 1,
+        "area": 20213,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#8fbfa8",
+        "role": "badge",
+        "count": 1,
+        "area": 10554,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5c6b7e",
+        "role": "text-accent",
+        "count": 1,
+        "area": 10004,
+        "contrast": "light"
+      },
+      {
+        "hex": "#e6bf7e",
+        "role": "badge",
+        "count": 1,
+        "area": 5792,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#e3eef4",
+        "role": "badge",
+        "count": 1,
+        "area": 1556,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#5b8e76",
+        "role": "text-accent",
+        "count": 1,
+        "area": 1350,
+        "contrast": "light"
+      },
+      {
+        "hex": "#f7ebd0",
+        "role": "badge",
+        "count": 1,
+        "area": 968,
+        "contrast": "dark"
+      },
+      {
+        "hex": "#b58748",
+        "role": "text-accent",
+        "count": 1,
+        "area": 650,
+        "contrast": "dark"
+      }
+    ]
+  },
+  "typography": {
+    "headingFont": {
+      "family": "Newsreader, \"Source Serif 4\", \"Times New Roman\", serif",
+      "cleanFamily": "Newsreader",
+      "weights": [
+        "500"
+      ],
+      "usedFor": "heading",
+      "fallback": "sans-serif"
+    },
+    "bodyFont": {
+      "family": "Nunito, \"Plus Jakarta Sans\", system-ui, sans-serif",
+      "cleanFamily": "Nunito",
+      "weights": [
+        "400"
+      ],
+      "usedFor": "body",
+      "fallback": "sans-serif"
+    },
+    "fontSizes": [
+      110,
+      56,
+      28,
+      24,
+      22,
+      20,
+      19,
+      18,
+      16,
+      15
+    ],
+    "lineHeights": [],
+    "details": [
+      {
+        "role": "H1",
+        "size": 28,
+        "weight": "500",
+        "lineHeight": "32.2px",
+        "letterSpacing": "-0.336px",
+        "font": "Newsreader"
+      },
+      {
+        "role": "H2",
+        "size": 18,
+        "weight": "500",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.216px",
+        "font": "Newsreader"
+      },
+      {
+        "role": "Body",
+        "size": 13,
+        "weight": "400",
+        "lineHeight": "18.85px",
+        "letterSpacing": "normal",
+        "font": "Nunito"
+      }
+    ]
+  },
+  "spacing": {
+    "base": 5,
+    "common": [
+      {
+        "value": 5,
+        "count": 48,
+        "role": "element"
+      },
+      {
+        "value": 10,
+        "count": 26,
+        "role": "element"
+      },
+      {
+        "value": 8,
+        "count": 12,
+        "role": "element"
+      },
+      {
+        "value": 24,
+        "count": 11,
+        "role": "card"
+      },
+      {
+        "value": 6,
+        "count": 7,
+        "role": "element"
+      },
+      {
+        "value": 7,
+        "count": 7,
+        "role": "element"
+      },
+      {
+        "value": 3,
+        "count": 3,
+        "role": "element"
+      },
+      {
+        "value": 12,
+        "count": 3,
+        "role": "element"
+      }
+    ]
+  },
+  "borderRadius": [
+    {
+      "value": 50,
+      "count": 19,
+      "role": "card"
+    },
+    {
+      "value": 14,
+      "count": 18,
+      "role": "button"
+    },
+    {
+      "value": 99,
+      "count": 11,
+      "role": "card"
+    },
+    {
+      "value": 24,
+      "count": 10,
+      "role": "card"
+    },
+    {
+      "value": 32,
+      "count": 10,
+      "role": "card"
+    },
+    {
+      "value": 12,
+      "count": 8,
+      "role": "button"
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(45, 61, 82, 0.04) 0px 16px 36px 0px, rgba(255, 255, 255, 0.5) 0px 1px 0px 0px inset",
+      "count": 10,
+      "level": "deep"
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.9) 0px 1px 2px 0px inset, rgba(45, 61, 82, 0.02) 0px 4px 12px 0px",
+      "count": 10,
+      "level": "low"
+    },
+    {
+      "value": "rgba(45, 61, 82, 0.03) 0px 1px 2px 0px",
+      "count": 7,
+      "level": "low"
+    },
+    {
+      "value": "rgba(45, 61, 82, 0.03) 0px 2px 6px 0px",
+      "count": 7,
+      "level": "mid"
+    },
+    {
+      "value": "rgba(45, 61, 82, 0.06) 0px 2px 6px 0px",
+      "count": 7,
+      "level": "mid"
+    },
+    {
+      "value": "rgba(45, 61, 82, 0.04) 0px 2px 6px 0px",
+      "count": 7,
+      "level": "mid"
+    },
+    {
+      "value": "rgba(45, 61, 82, 0.04) 0px 8px 32px 0px",
+      "count": 5,
+      "level": "deep"
+    },
+    {
+      "value": "rgba(91, 142, 118, 0.22) 0px 6px 16px 0px",
+      "count": 2,
+      "level": "high"
+    }
+  ],
+  "components": {
+    "primaryButton": {
+      "bg": "#e1eee7",
+      "border": "",
+      "borderRadius": 14,
+      "color": "#5b8e76",
+      "fontSize": 13.5,
+      "fontWeight": "600",
+      "paddingH": 12,
+      "paddingV": 10,
+      "variant": "filled"
+    },
+    "secondaryButton": {
+      "bg": "#fffefa",
+      "border": "0.854701px solid rgba(45, 61, 82, 0.14)",
+      "borderRadius": 999,
+      "color": "#2d3d52",
+      "fontSize": 12,
+      "fontWeight": "700",
+      "paddingH": 12,
+      "paddingV": 6,
+      "variant": "pill"
+    },
+    "buttons": [
+      {
+        "bg": "#e1eee7",
+        "border": "",
+        "borderRadius": 14,
+        "color": "#5b8e76",
+        "fontSize": 13.5,
+        "fontWeight": "600",
+        "paddingH": 12,
+        "paddingV": 10,
+        "variant": "filled"
+      },
+      {
+        "bg": "transparent",
+        "border": "",
+        "borderRadius": 14,
+        "color": "#5c6b7e",
+        "fontSize": 13.5,
+        "fontWeight": "600",
+        "paddingH": 12,
+        "paddingV": 10,
+        "variant": "ghost"
+      },
+      {
+        "bg": "#fffefa",
+        "border": "0.854701px solid rgba(45, 61, 82, 0.14)",
+        "borderRadius": 999,
+        "color": "#2d3d52",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "paddingH": 12,
+        "paddingV": 6,
+        "variant": "pill"
+      },
+      {
+        "bg": "#8fbfa8",
+        "border": "0.854701px solid rgb(143, 191, 168)",
+        "borderRadius": 999,
+        "color": "#fffefa",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "paddingH": 12,
+        "paddingV": 6,
+        "variant": "pill"
+      },
+      {
+        "bg": "transparent",
+        "border": "",
+        "borderRadius": 999,
+        "color": "#5c6b7e",
+        "fontSize": 12.5,
+        "fontWeight": "800",
+        "paddingH": 12,
+        "paddingV": 0,
+        "variant": "pill"
+      },
+      {
+        "bg": "transparent",
+        "border": "",
+        "borderRadius": 999,
+        "color": "#ffffff",
+        "fontSize": 12.5,
+        "fontWeight": "800",
+        "paddingH": 12,
+        "paddingV": 0,
+        "variant": "pill"
+      }
+    ],
+    "card": {
+      "bg": "#fffefa",
+      "borderRadius": 20,
+      "padding": 12,
+      "shadow": "rgba(45, 61, 82, 0.04) 0px 2px 8px 0px"
+    }
+  },
+  "fontFaces": [],
+  "cssCustomProperties": [
+    {
+      "name": "--rice",
+      "value": "#fbf7ee",
+      "category": "color"
+    },
+    {
+      "name": "--rice-deep",
+      "value": "#f4e9d0",
+      "category": "color"
+    },
+    {
+      "name": "--paper",
+      "value": "#fffdf7",
+      "category": "color"
+    },
+    {
+      "name": "--paper-warm",
+      "value": "#fbf1df",
+      "category": "color"
+    },
+    {
+      "name": "--ink",
+      "value": "#2d3d52",
+      "category": "color"
+    },
+    {
+      "name": "--ink-soft",
+      "value": "#5c6b7e",
+      "category": "color"
+    },
+    {
+      "name": "--pencil",
+      "value": "#a5a89f",
+      "category": "color"
+    },
+    {
+      "name": "--line",
+      "value": "#2d3d5224",
+      "category": "color"
+    },
+    {
+      "name": "--line-soft",
+      "value": "#2d3d5214",
+      "category": "color"
+    },
+    {
+      "name": "--jade",
+      "value": "#8fbfa8",
+      "category": "color"
+    },
+    {
+      "name": "--jade-deep",
+      "value": "#5b8e76",
+      "category": "color"
+    },
+    {
+      "name": "--jade-soft",
+      "value": "#e1eee7",
+      "category": "color"
+    },
+    {
+      "name": "--sky",
+      "value": "#9ec2d6",
+      "category": "color"
+    },
+    {
+      "name": "--sky-deep",
+      "value": "#6b96ae",
+      "category": "color"
+    },
+    {
+      "name": "--sky-soft",
+      "value": "#e3eef4",
+      "category": "color"
+    },
+    {
+      "name": "--blossom",
+      "value": "#e8b7b1",
+      "category": "color"
+    },
+    {
+      "name": "--blossom-deep",
+      "value": "#bf7e78",
+      "category": "color"
+    },
+    {
+      "name": "--red-deep",
+      "value": "#d32f2f",
+      "category": "color"
+    },
+    {
+      "name": "--blossom-soft",
+      "value": "#f8e5e1",
+      "category": "color"
+    },
+    {
+      "name": "--amber",
+      "value": "#e6bf7e",
+      "category": "color"
+    },
+    {
+      "name": "--amber-deep",
+      "value": "#b58748",
+      "category": "color"
+    },
+    {
+      "name": "--amber-soft",
+      "value": "#f7ebd0",
+      "category": "color"
+    },
+    {
+      "name": "--plum",
+      "value": "#b19bb5",
+      "category": "color"
+    },
+    {
+      "name": "--plum-soft",
+      "value": "#ece3ee",
+      "category": "color"
+    },
+    {
+      "name": "--plum-deep",
+      "value": "#6f5677",
+      "category": "color"
+    },
+    {
+      "name": "--clay",
+      "value": "#c08e6e",
+      "category": "color"
+    },
+    {
+      "name": "--clay-soft",
+      "value": "#f3e4d8",
+      "category": "color"
+    },
+    {
+      "name": "--clay-deep",
+      "value": "#9a6440",
+      "category": "color"
+    },
+    {
+      "name": "--shadow-paper",
+      "value": "0 1px 0 #fff9 inset, 0 8px 24px #2d3d520f, 0 1px 0 #2d3d520a",
+      "category": "color"
+    },
+    {
+      "name": "--shadow-card",
+      "value": "0 1px 0 #fff9 inset, 0 14px 36px #2d3d521a, 0 2px 0 #2d3d520f",
+      "category": "color"
+    },
+    {
+      "name": "--shadow-lift",
+      "value": "0 22px 50px #2d3d5229, 0 6px 12px #2d3d5214",
+      "category": "color"
+    },
+    {
+      "name": "--r-sm",
+      "value": "10px",
+      "category": "spacing"
+    },
+    {
+      "name": "--r-md",
+      "value": "14px",
+      "category": "spacing"
+    },
+    {
+      "name": "--r-lg",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "name": "--r-xl",
+      "value": "26px",
+      "category": "spacing"
+    },
+    {
+      "name": "--r-pill",
+      "value": "999px",
+      "category": "spacing"
+    },
+    {
+      "name": "--bottomnav-clearance",
+      "value": "88px",
+      "category": "spacing"
+    },
+    {
+      "name": "--font-display",
+      "value": "\"Newsreader\", \"Source Serif 4\", \"Times New Roman\", serif",
+      "category": "typography"
+    },
+    {
+      "name": "--font-body",
+      "value": "\"Nunito\", \"Plus Jakarta Sans\", system-ui, sans-serif",
+      "category": "typography"
+    },
+    {
+      "name": "--font-hand",
+      "value": "\"Nunito\", \"Plus Jakarta Sans\", system-ui, sans-serif",
+      "category": "typography"
+    },
+    {
+      "name": "--font-zh",
+      "value": "\"Noto Serif SC\", \"Songti SC\", serif",
+      "category": "typography"
+    },
+    {
+      "name": "--ease-spring",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "category": "other"
+    },
+    {
+      "name": "--ease-soft",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "category": "other"
+    },
+    {
+      "name": "--ease-ink",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "category": "other"
+    },
+    {
+      "name": "--ease-bounce",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "category": "other"
+    },
+    {
+      "name": "--glass-blur-sm",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "name": "--glass-blur-md",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "name": "--glass-blur-lg",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "name": "--glass-bg",
+      "value": "#fffdf7b8",
+      "category": "color"
+    },
+    {
+      "name": "--glass-border",
+      "value": "#ffffff80",
+      "category": "color"
+    },
+    {
+      "name": "--glass-shadow",
+      "value": "0 8px 32px #2d3d520d, 0 1px 0 #2d3d5208",
+      "category": "color"
+    },
+    {
+      "name": "--glass-rice",
+      "value": "linear-gradient(135deg, #fffdf7c2 0%, #fbf7eead 50%, #fffdf7c7 100%)",
+      "category": "color"
+    },
+    {
+      "name": "--grain-opacity",
+      "value": ".42",
+      "category": "spacing"
+    },
+    {
+      "name": "--dur-fast",
+      "value": ".15s",
+      "category": "other"
+    },
+    {
+      "name": "--dur-base",
+      "value": ".22s",
+      "category": "other"
+    },
+    {
+      "name": "--dur-slow",
+      "value": ".35s",
+      "category": "other"
+    },
+    {
+      "name": "--body-bg",
+      "value": "radial-gradient(60% 50% at 8% 6%, #8fbfa838 0%, transparent 60%), radial-gradient(45% 40% at 95% 10%, #e8b7b12e 0%, transparent 65%), radial-gradient(55% 50% at 90% 95%, #9ec2d629 0%, transparent 65%), radial-gradient(40% 35% at 6% 95%, #e6bf7e29 0%, transparent 65%), linear-gradient(180deg, #fcf7ec 0%, #fbf7ee 60%, #f7efdf 100%)",
+      "category": "color"
+    }
+  ],
+  "tags": [
+    "light",
+    "rounded",
+    "accented",
+    "serif"
+  ],
+  "mood": "Friendly, approachable design with rounded shapes and generous whitespace."
+}

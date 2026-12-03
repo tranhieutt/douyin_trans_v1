@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Bàn dựng dịch và lồng tiếng Việt cho video Douyin">
+  <title>Bàn dựng Việt ngữ</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Đi tới bàn dựng</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Trang chủ Bàn dựng Việt ngữ">
+      <span class="brand-mark" aria-hidden="true">译</span>
+      <span><strong>Bàn dựng</strong><small>Việt ngữ</small></span>
+    </a>
+    <div class="top-actions">
+      <label class="project-picker">
+        <span>Dự án</span>
+        <select id="projectSelect" aria-label="Chọn dự án"></select>
+      </label>
+      <button class="button button-quiet" id="refreshButton" type="button">Làm mới</button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <nav class="side-menu paper" aria-label="Menu chính">
+      <a href="#ban-dung" data-view="ban-dung" aria-current="page">Bàn dựng</a>
+      <a href="#mv-hoan-thanh" data-view="mv-hoan-thanh">MV Đã Hoàn Thành</a>
+      <a href="#mv-chua-dich" data-view="mv-chua-dich">MV Chưa Dịch</a>
+      <a href="#video-final" data-view="video-final">Video Final</a>
+    </nav>
+    <main id="workspace" class="shell">
+      <div id="editorView">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div>
+        <p class="date-line" id="todayLabel">Bàn dựng hôm nay</p>
+        <h1 id="pageTitle" tabindex="-1">Từ link Douyin đến bản lồng tiếng hoàn chỉnh.</h1>
+        <p>Mỗi công đoạn có một đầu ra rõ ràng để bạn kiểm tra, sửa và tiếp tục khi đã sẵn sàng.</p>
+      </div>
+      <div class="intro-stamp" aria-label="Quy trình gồm bảy công đoạn">
+        <strong>7</strong>
+        <span>công đoạn<br>liền mạch</span>
+      </div>
+    </section>
+
+    <section class="new-job paper" aria-labelledby="sourceTitle">
+      <div class="section-heading">
+        <div>
+          <h2 id="sourceTitle">Bắt đầu video mới</h2>
+          <p>Dán link chia sẻ Douyin, link video hoặc đường dẫn MP4 trên máy.</p>
+        </div>
+      </div>
+      <form id="startForm" class="source-form">
+        <label class="field field-grow">
+          <span>Nguồn video</span>
+          <input id="sourceInput" name="source" type="text" required autocomplete="off" placeholder="https://v.douyin.com/...">
+          <small>Chỉ xử lý video bạn sở hữu hoặc được phép sử dụng.</small>
+        </label>
+        <label class="field project-name-field">
+          <span>Tên dự án</span>
+          <input id="projectNameInput" name="project" type="text" pattern="[A-Za-z0-9_-]+" placeholder="video_03">
+          <small>Để trống để đặt tên tự động.</small>
+        </label>
+        <button class="button button-primary start-button" type="submit">Bắt đầu xử lý</button>
+      </form>
+    </section>
+
+    <section class="paper batch-panel" aria-labelledby="batchTitle">
+      <div class="section-heading">
+        <h2 id="batchTitle">Xử lý nhiều link</h2>
+        <p>Dán các link hoặc nội dung chia sẻ Douyin. Mỗi video được tải, làm sạch và nhận diện lời Trung theo thứ tự.</p>
+      </div>
+      <form id="batchForm" class="batch-form">
+        <label class="field" for="batchInput">
+          <span>Danh sách link Douyin</span>
+          <textarea id="batchInput" rows="4" maxlength="50000" required aria-describedby="batchHelp"
+            placeholder="https://v.douyin.com/…&#10;https://www.douyin.com/video/…"></textarea>
+          <small id="batchHelp">Có thể dán cả đoạn văn bản. Link trùng được gộp. Video có transcript sẽ chờ bản dịch SRT.</small>
+        </label>
+        <button class="button button-primary" id="batchSubmit" type="submit">Chạy batch</button>
+        <p id="batchStatus" role="status"></p>
+      </form>
+      <ol id="batchList" class="library-list"></ol>
+      <pre id="batchLog" class="batch-log" aria-label="Nhật ký video đã chọn" hidden></pre>
+    </section>
+
+    <div class="work-grid">
+      <aside class="workflow paper" aria-labelledby="workflowTitle">
+        <div class="workflow-title-row">
+          <div>
+            <p class="micro-label">Tiến độ</p>
+            <h2 id="workflowTitle">Quy trình video</h2>
+          </div>
+          <span class="status-chip" id="projectStatus">Chưa có dự án</span>
+        </div>
+        <ol class="step-list" id="stepList"></ol>
+      </aside>
+
+      <section class="stage paper" aria-live="polite">
+        <div id="stageLoading" class="state-panel loading-state">
+          <span class="skeleton skeleton-title"></span>
+          <span class="skeleton"></span>
+          <span class="skeleton skeleton-short"></span>
+        </div>
+
+        <div id="stageEmpty" class="state-panel empty-state" hidden>
+          <span class="empty-mark" aria-hidden="true">译</span>
+          <h2>Chưa có video trong bàn dựng</h2>
+          <p>Dán một link ở phía trên để bắt đầu. Tiến độ sẽ được lưu theo từng file đầu ra.</p>
+        </div>
+
+        <div id="stageError" class="state-panel error-state" hidden>
+          <h2>Không tải được dữ liệu</h2>
+          <p id="errorMessage"></p>
+          <button class="button button-secondary" id="retryButton" type="button">Thử lại</button>
+        </div>
+
+        <div id="stageContent" hidden>
+          <div class="stage-header">
+            <div>
+              <p class="micro-label" id="stageKicker">Công đoạn hiện tại</p>
+              <h2 id="stageTitle">Đang chuẩn bị</h2>
+              <p id="stageDescription"></p>
+            </div>
+            <span class="stage-badge" id="stageBadge">Chờ</span>
+          </div>
+          <div id="stageBody"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="console paper" aria-labelledby="logTitle">
+      <div class="console-head">
+        <div>
+          <p class="micro-label">Nhật ký</p>
+          <h2 id="logTitle">Hoạt động gần đây</h2>
+        </div>
+        <span id="jobIndicator" class="job-indicator">Sẵn sàng</span>
+      </div>
+      <pre id="logOutput">Chưa có hoạt động.</pre>
+    </section>
+      </div>
+      <section id="libraryView" class="library paper" aria-labelledby="libraryTitle" hidden>
+        <h1 id="libraryTitle" tabindex="-1"></h1>
+        <p id="libraryDescription"></p>
+        <p id="libraryStatus" role="status"></p>
+        <ul id="libraryList" class="library-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
